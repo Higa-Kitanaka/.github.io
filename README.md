@@ -9,7 +9,7 @@
 </head>
 <body>
 <div id="outer">
-
+<header>
 <div id="header-inner"><h1>あなたのＨＰタイトル</h1></div>
 </header>
 <div id="container">

@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="ページの説明">
 <meta name="keywords" content="ページのキーワードA,B,C">
-<link rel="stylesheet" href="index.css"
+<link rel="stylesheet" href="index.css">
 </head>
 <body>
 <div id="outer">
-<header>
+
 <div id="header-inner"><h1>あなたのＨＰタイトル</h1></div>
 </header>
 <div id="container">
